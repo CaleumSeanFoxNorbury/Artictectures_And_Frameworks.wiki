@@ -13,8 +13,35 @@ Next, creation of a main file called: `main.js` will be the base of the applicat
 
 After the packages file needs editing so that the file is able to be ran with the command: `npm start`. To do this, add this instead of the test script:
 
->scripts:
->
-> "Start",  "nodemon main.js"
->
+```
+scripts:
+ "Start",  "nodemon main.js"
+```
+
+After this, enter the following code within was placed within the main.js file for defining the port and server setup:
+```
+"use strict";
+
+const express = require('express');
+ 
+const app = express();
+
+const port = 3000;
+
+app.set('view engine', 'ejs');
+
+
+app.get("/", (req, res) =>{
+    res.send("<h1>Welcome to the AAF Express JS server</h1>");
+});
+
+
+app.listen(port, ()=>{
+   console.log(`The AAF express js server has started and is listerning on port number:${port}`);
+});
+```
+Now that the server is all setup, the running command to test manual test this would be:
+
+`http://localhost:3000` //or port that was defined 
+
 
