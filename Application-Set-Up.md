@@ -17,6 +17,7 @@ After the packages file needs editing so that the file is able to be ran with th
 scripts:
  "Start",  "nodemon main.js"
 ```
+## Defining port and server set-up
 
 After this, enter the following code within was placed within the main.js file for defining the port and server setup:
 ```
