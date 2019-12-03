@@ -43,6 +43,18 @@ app.listen(port, ()=>{
 ```
 Now that the server is all setup, the running command to test manual test this would be:
 
-`http://localhost:3000` //or port that was defined 
+`http://localhost:3000` - or port that was defined (e.g. http://localhost:portNumber)
 
+Lastly, the express-layout package needs to be installed for layout support throughout the application. to install and set-up please use the following commands and code(the code should be placed within the main.js file):
 
+`npm install express-layout` - this will install the required packages.
+
+Required code:
+
+```
+var express = require('express'),
+    layout = require('express-layout'),
+    app = express();
+ 
+app.use(layout());
+```
