@@ -5,7 +5,7 @@ First the project will require a framework packages to get started with the proj
 
 Express.js - `npm install ejs -S`
 
-Nodemon - `npm install -g nodemon` //installs this globally( -g )
+Nodemon - `npm install -g nodemon` - installs this globally( -g )
 
 Next, creation of a main file called: `main.js` will be the base of the application and will contain all the starting needs.  first the following command needs to be ran to initialise the current packages of the application:
 
