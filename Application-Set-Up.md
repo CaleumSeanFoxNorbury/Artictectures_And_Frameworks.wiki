@@ -49,6 +49,8 @@ Lastly, the express-layout package needs to be installed for layout support thro
 
 `npm install express-layout` - this will install the required packages.
 
+`npm install express-ejs-layouts` - this will install all dependencies needed for ejs-layouts
+
 Required code:
 
 ```
