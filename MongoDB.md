@@ -15,5 +15,8 @@ After this, run mongo.exe within the same directory that's as mondod. The follow
 `use DATABASE_NAME` //creates or switches to an existing database
 
 
+MAKE SURE MONGO IS RUNNNING THEN CONNECT TO THE COMPASS
+
+
 about mmongodb(12/12/2019)
 https://www.google.com/searchq=what+is+mongodb&rlz=1C1AVUC_enGB819GB834&oq=what+is+mongodb&aqs=chrome..69i57j0l7.4205j0j7&sourceid=chrome&ie=UTF-8
